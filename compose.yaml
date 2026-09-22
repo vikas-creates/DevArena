@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: devarena-postgres
+
+    environment:
+      POSTGRES_USER: devarena_user
+      POSTGRES_PASSWORD: devarena_password
+      POSTGRES_DB: devarena
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - devarena_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  devarena_postgres_data:
