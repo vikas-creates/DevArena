@@ -25,7 +25,12 @@ try {
 
     result = await umzug.down({ to, });
   } else {
-    result = await umzug.down();
+    result = await umzug.down({ to: 0 });
+
+    const tables = await sequelize.getQueryInterface().showAllTables();
+    if (tables.includes("SequelizeMeta")) {
+      await sequelize.getQueryInterface().dropTable("SequelizeMeta");
+    }
   }
 
   console.log('Rollback result:', result);
