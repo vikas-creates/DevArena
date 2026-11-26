@@ -18,6 +18,7 @@ const filePath = path.join(migrationsDir, fileName);
 
 const template = `
 import type { Migration } from "../config/umzug.js";
+import {DataTypes} from "sequelize";
 
 export const up: Migration = async ({ context: queryInterface }) => {
   // write migration here

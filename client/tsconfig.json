@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "target": "ES2022", //The target tells TypeScript which JavaScript version to generate when it emits JavaScript.
+        "lib": ["DOM", "DOM.Iterable", "ESNext"], //lib provides type definitions. It does not automatically install or implement these APIs in your runtime.
+        "allowJs": false, //JavaScript files are not included as project source files through normal project inclusion.
+        "skipLibCheck": true, //This option skips type checking of declaration files.
+        "strict": true, //enables several strict checking options, including strictNullChecks and noImplicitAny
+        "forceConsistentCasingInFileNames": true, //This prevents inconsistent filename casing in imports.
+        "module": "ESNext", //ESNext means it preserves modern ECMAScript module syntax.
+        "moduleResolution": "bundler", //bundler is designed for projects where tools such as Vite handle the actual bundling.
+        "resolveJsonModule": true, //Allows you to import JSON files into your TypeScript code.
+        "isolatedModules": true, //This option ensures that each file can be safely transpiled without relying on other files in the project.
+        "noEmit": true, //This option prevents TypeScript from emitting JavaScript files during the compilation process.
+        "jsx": "react-jsx" //This option specifies the JSX factory to use when compiling JSX syntax. The react-jsx option is used for React 17 and newer, enabling the new JSX transform.
+    },
+    "include": ["src"] //This option specifies the files or directories to include in the compilation process. In this case, it includes all files in the src directory.
+}
